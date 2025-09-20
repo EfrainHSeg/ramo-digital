@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramo Digital para Luciana 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="controls">
+        <button class="control-btn" onclick="toggleNightMode()">🌙</button>
+        <button class="control-btn" onclick="shareRamo()">📱 Compartir</button>
+        <button class="control-btn" onclick="toggleMessages()">💻 Mensajes</button>
+    </div>
+
+    <div class="container">
+        <h1 class="title">🌹 Para Luciana 🌹</h1>
+        <p class="subtitle">2 meses programando juntos nuestro amor</p>
+
+        <div class="bouquet-wrapper">
+            <div class="bouquet">
+                <div class="flowers-container">
+                    <div class="flower flower1" onclick="showLoveLetter(1)">
+                        <svg viewBox="0 0 100 100">
+                            <defs>
+                                <radialGradient id="pink1" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#ff8a95" />
+                                    <stop offset="100%" stop-color="#ff6b7d" />
+                                </radialGradient>
+                            </defs>
+                            <circle cx="50" cy="30" r="18" fill="url(#pink1)" />
+                            <circle cx="28" cy="55" r="18" fill="url(#pink1)" />
+                            <circle cx="72" cy="55" r="18" fill="url(#pink1)" />
+                            <circle cx="50" cy="72" r="18" fill="url(#pink1)" />
+                            <circle cx="50" cy="50" r="12" fill="#ffd93d" />
+                        </svg>
+                    </div>
+
+                    <div class="flower flower2" onclick="showLoveLetter(2)">
+                        <svg viewBox="0 0 100 100">
+                            <defs>
+                                <radialGradient id="purple1" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#c44569" />
+                                    <stop offset="100%" stop-color="#9b59b6" />
+                                </radialGradient>
+                            </defs>
+                            <circle cx="50" cy="28" r="20" fill="url(#purple1)" />
+                            <circle cx="26" cy="56" r="20" fill="url(#purple1)" />
+                            <circle cx="74" cy="56" r="20" fill="url(#purple1)" />
+                            <circle cx="50" cy="74" r="20" fill="url(#purple1)" />
+                            <circle cx="50" cy="50" r="14" fill="#f39c12" />
+                        </svg>
+                    </div>
+
+                    <div class="flower flower3" onclick="showLoveLetter(3)">
+                        <svg viewBox="0 0 100 100">
+                            <defs>
+                                <radialGradient id="rose1" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#ff9ff3" />
+                                    <stop offset="100%" stop-color="#f368e0" />
+                                </radialGradient>
+                            </defs>
+                            <circle cx="50" cy="32" r="17" fill="url(#rose1)" />
+                            <circle cx="30" cy="54" r="17" fill="url(#rose1)" />
+                            <circle cx="70" cy="54" r="17" fill="url(#rose1)" />
+                            <circle cx="50" cy="70" r="17" fill="url(#rose1)" />
+                            <circle cx="50" cy="50" r="11" fill="#e67e22" />
+                        </svg>
+                    </div>
+
+                    <div class="flower flower4" onclick="showLoveLetter(4)">
+                        <svg viewBox="0 0 100 100">
+                            <defs>
+                                <radialGradient id="coral1" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#ff7675" />
+                                    <stop offset="100%" stop-color="#fd79a8" />
+                                </radialGradient>
+                            </defs>
+                            <circle cx="50" cy="34" r="16" fill="url(#coral1)" />
+                            <circle cx="32" cy="52" r="16" fill="url(#coral1)" />
+                            <circle cx="68" cy="52" r="16" fill="url(#coral1)" />
+                            <circle cx="50" cy="68" r="16" fill="url(#coral1)" />
+                            <circle cx="50" cy="50" r="10" fill="#fdcb6e" />
+                        </svg>
+                    </div>
+
+                    <div class="flower flower5" onclick="showLoveLetter(5)">
+                        <svg viewBox="0 0 100 100">
+                            <defs>
+                                <radialGradient id="magenta1" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#e84393" />
+                                    <stop offset="100%" stop-color="#fd79a8" />
+                                </radialGradient>
+                            </defs>
+                            <circle cx="50" cy="33" r="16" fill="url(#magenta1)" />
+                            <circle cx="32" cy="53" r="16" fill="url(#magenta1)" />
+                            <circle cx="68" cy="53" r="16" fill="url(#magenta1)" />
+                            <circle cx="50" cy="67" r="16" fill="url(#magenta1)" />
+                            <circle cx="50" cy="50" r="10" fill="#f39c12" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="stems-container">
+                    <div class="stem stem1">
+                        <div class="leaf leaf1"></div>
+                        <div class="leaf leaf2"></div>
+                    </div>
+                    <div class="stem stem2">
+                        <div class="leaf leaf1"></div>
+                        <div class="leaf leaf2"></div>
+                    </div>
+                    <div class="stem stem3">
+                        <div class="leaf leaf1"></div>
+                        <div class="leaf leaf2"></div>
+                    </div>
+                    <div class="stem stem4">
+                        <div class="leaf leaf1"></div>
+                    </div>
+                    <div class="stem stem5">
+                        <div class="leaf leaf1"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="interaction-hint">💕 Toca las flores para leer cartas de amor 💕</p>
+
+        <div class="hearts-container" id="hearts-container"></div>
+        <div class="fireworks-container" id="fireworks-container"></div>
+        <div class="stars" id="stars-container"></div>
+
+        <div class="code-signature">
+            // Desarrollado con 💖 especialmente para Luciana
+        </div>
+    </div>
+
+    <!-- Panel de mensajes románticos -->
+    <div class="messages-panel" id="messages-panel">
+        <button class="close-messages" onclick="toggleMessages()">&times;</button>
+        <h3>💻 Mensajes de Amor 💻</h3>
+        <div class="message-item">
+            <strong>💕 Consola del Corazón:</strong><br>
+            <code>console.log('¡Hola Luciana!');</code>
+        </div>
+        <div class="message-item">
+            <strong>🌹 Debug del Amor:</strong><br>
+            <code>// Este ramo fue creado especialmente para ti</code>
+        </div>
+        <div class="message-item">
+            <strong>💖 Variable Romántica:</strong><br>
+            <code>let amor = 'Luciana Chahuayla';</code>
+        </div>
+        <div class="message-item">
+            <strong>✨ Función Especial:</strong><br>
+            <code>function amarLuciana() { return '♾️'; }</code>
+        </div>
+        <div class="message-item">
+            <strong>🎯 Comentario Dulce:</strong><br>
+            <code>// TODO: Crear más sorpresas para Luciana</code>
+        </div>
+        <div class="message-item">
+            <strong>💕 Declaración Final:</strong><br>
+            <code>if(luciana.smile) { myHeart.melt(); }</code>
+        </div>
+    </div>
+
+    <!-- Modal para cartas de amor -->
+    <div class="love-letter-modal" id="love-letter-modal">
+        <div class="love-letter">
+            <button class="close-letter" onclick="closeLoveLetter()">&times;</button>
+            <h3 id="letter-title">💕 Carta de Amor 💕</h3>
+            <p id="letter-content"></p>
+        </div>
+    </div>
+
+    <!-- Modal para compartir -->
+    <div class="share-modal" id="share-modal">
+        <div class="share-container">
+            <button class="close-letter" onclick="closeShare()">&times;</button>
+            <h3 class="share-title">📱 Compartir este Ramo de Amor</h3>
+            <p style="color: #6c757d; margin-bottom: 25px;">Comparte este regalo especial con el mundo 💕</p>
+            <div class="share-buttons">
+                <button class="share-btn whatsapp" onclick="shareWhatsApp()">
+                    📱 WhatsApp
+                </button>
+                <button class="share-btn facebook" onclick="shareFacebook()">
+                    📘 Facebook
+                </button>
+                <button class="share-btn twitter" onclick="shareTwitter()">
+                    🐦 Twitter
+                </button>
+                <button class="share-btn copy" onclick="copyLink()">
+                    📋 Copiar enlace
+                </button>
+            </div>
+            <div id="copy-notification" style="color: #28a745; font-weight: 600; opacity: 0; transition: opacity 0.3s;">
+                ✅ ¡Enlace copiado al portapapeles!
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
